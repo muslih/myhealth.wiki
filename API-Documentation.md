@@ -83,6 +83,7 @@ curl -X POST \
 }'
 ```
 ### Show Schedule
+```
 curl -X GET \
   http://localhost:3000/doctors/:id/appointments \
   -H 'Accept: */*' \
@@ -93,4 +94,4 @@ curl -X GET \
   "end_time": "19:00",
   "hospital": 1
 }'
-
+```
