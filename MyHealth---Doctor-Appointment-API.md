@@ -10,3 +10,5 @@ bundle exec rails db:seed
 bundle exec rspec
 bundle exec rails s
 ```
+
+For API documentation please click here
