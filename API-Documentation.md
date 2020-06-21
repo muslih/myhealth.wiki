@@ -1,12 +1,12 @@
 ## Routes
 ```
-               signup_users POST   /users/signup(.:format)                                              users#create
-               appointments POST   /appointments(.:format)                                              appointments#create
-        appointments_doctor GET    /doctors/:id/appointments(.:format)                                  doctors#appointments
-                    doctors GET    /doctors(.:format)                                                   doctors#index
-                            POST   /doctors(.:format)                                                   doctors#create
-                   hospital GET    /hospitals/:id(.:format)                                             hospitals#show
-                      login POST   /login(.:format)                                                     users#login
+               signup_users POST   /users/signup(.:format)                            users#create
+               appointments POST   /appointments(.:format)                            appointments#create
+        appointments_doctor GET    /doctors/:id/appointments(.:format)                doctors#appointments
+                    doctors GET    /doctors(.:format)                                 doctors#index
+                            POST   /doctors(.:format)                                 doctors#create
+                   hospital GET    /hospitals/:id(.:format)                           hospitals#show
+                      login POST   /login(.:format)                                   users#login
 ```
 
 ## User
