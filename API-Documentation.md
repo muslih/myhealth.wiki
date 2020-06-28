@@ -43,12 +43,7 @@ curl -X POST \
 curl -X GET \
   http://localhost:3000/hospitals \
   -H 'Accept: */*' \
-  -H 'Content-Type: application/json' \
-  -d '{
-  "name": "Doctor ganteng",
-  "start_time": "08:00",
-  "end_time": "19:00",
-  "hospital": 1
+  -H 'Content-Type: application/json'
 }'
 ```
 
@@ -89,10 +84,5 @@ curl -X GET \
   http://localhost:3000/doctors/:id/appointments \
   -H 'Accept: */*' \
   -H 'Content-Type: application/json' \
-  -d '{
-  "name": "Doctor hensem",
-  "start_time": "08:00",
-  "end_time": "19:00",
-  "hospital": 1
-}'
+'
 ```
