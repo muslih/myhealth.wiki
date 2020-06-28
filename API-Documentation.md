@@ -45,7 +45,7 @@ curl -X GET \
   -H 'Accept: */*' \
   -H 'Content-Type: application/json' \
   -d '{
-  "name": "Doctor jelek",
+  "name": "Doctor ganteng",
   "start_time": "08:00",
   "end_time": "19:00",
   "hospital": 1
@@ -61,7 +61,7 @@ curl -X POST \
   -H 'Authorization: Bearer YOUR_TOKEN' \
   -H 'Content-Type: application/json' \
   -d '{
-  "name": "Doctor jelek",
+  "name": "Doctor tamvan",
   "start_time": "08:00",
   "end_time": "19:00",
   "hospital": 1
@@ -90,7 +90,7 @@ curl -X GET \
   -H 'Accept: */*' \
   -H 'Content-Type: application/json' \
   -d '{
-  "name": "Doctor jelek",
+  "name": "Doctor hensem",
   "start_time": "08:00",
   "end_time": "19:00",
   "hospital": 1
